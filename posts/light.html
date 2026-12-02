@@ -8,7 +8,7 @@
 
   <!-- ═══ SEO Primary ═══ -->
   <title>האור מתחיל בקטן — ספר משפחתי לשמונת לילות החנוכה | הרב יוסף ברוך פרומר</title>
-  <meta name="description" content="ספר משפחתי לחנוכה: לכל לילה סיפור אישי, מקור מן המסורת, לימוד, כיוונים לשיחה, חידון, אור קטן ודף למזכרת. ספר דיגיטלי ב-18 ש״ח." />
+  <meta name="description" content="ספר משפחתי לחנוכה: לכל לילה סיפור אישי, מקור מן המסורת, לימוד, כיוונים לשיחה, חידון, אור קטן ודף למזכרת. ספר מודפס צבעוני ב-49 ש״ח, או ספר דיגיטלי ב-18 ש״ח." />
   <meta name="keywords" content="ספר לחנוכה, חנוכה למשפחה, האור מתחיל בקטן, שמונה לילות חנוכה, הרב יוסף ברוך פרומר, ספר דיגיטלי חנוכה, Light Starts Small" />
   <meta name="author" content="יוסף ברוך פרומר" />
   <meta name="robots" content="index, follow" />
@@ -47,8 +47,14 @@
     "description": "ספר משפחתי לחנוכה: לכל לילה סיפור אישי קצר, מקור מן המסורת, לימוד, כיוונים לשיחה, חידון הלילה, אור קטן ודף למזכרת.",
     "image": "https://rabbiyos.com/img/lightbook/cover-he.jpg",
     "url": "https://rabbiyos.com/posts/light.html",
-    "bookFormat": "https://schema.org/EBook",
-    "offers": { "@type": "Offer", "price": "18", "priceCurrency": "ILS", "availability": "https://schema.org/InStock", "url": "https://payhip.com/b/wuDV1" }
+    "workExample": [
+      { "@type": "Book", "bookFormat": "https://schema.org/Paperback", "inLanguage": "he",
+        "offers": { "@type": "Offer", "price": "49", "priceCurrency": "ILS", "availability": "https://schema.org/InStock", "url": "https://bookpod.co.il/book/%D7%94%D7%90%D7%95%D7%A8-%D7%9E%D7%AA%D7%97%D7%99%D7%9C-%D7%91%D7%A7%D7%98%D7%9F-36532" } },
+      { "@type": "Book", "bookFormat": "https://schema.org/EBook", "inLanguage": "he",
+        "offers": { "@type": "Offer", "price": "18", "priceCurrency": "ILS", "availability": "https://schema.org/InStock", "url": "https://payhip.com/b/wuDV1" } },
+      { "@type": "Book", "name": "Light Starts Small: A Hanukkah Family Companion", "bookFormat": "https://schema.org/Paperback", "inLanguage": "en",
+        "offers": { "@type": "Offer", "price": "59", "priceCurrency": "ILS", "availability": "https://schema.org/InStock", "url": "https://bookpod.co.il/book/light-starts-small-36533" } }
+    ]
   }
   </script>
 
@@ -72,6 +78,40 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
   <link rel="stylesheet" href="../css/site.css" />
   <link rel="stylesheet" href="../css/blog.css" />
+
+  <!-- ═══ "Peek inside" page carousel ═══ -->
+  <style>
+    .peek{ position:relative; margin:2rem 0 2.5rem; padding:2rem 0 1.6rem; border-radius:22px; overflow:hidden; color:#f6ecd6;
+      background:radial-gradient(520px 260px at 50% 55%, rgba(222,170,48,.22), transparent 70%), linear-gradient(180deg,#0c1428 0%,#1c2a48 100%); }
+    .peek-head{ text-align:center; padding:0 1rem; }
+    .peek-head h2{ color:#f6ecd6; margin:0 0 .3rem; font-weight:900; }
+    .peek-head p{ margin:0; color:#78c8e8; font-size:.95rem; }
+    .peek-track{ display:flex; gap:18px; overflow-x:auto; scroll-snap-type:x mandatory; padding:28px max(18%, calc(50% - 130px)); scrollbar-width:none; -webkit-overflow-scrolling:touch; }
+    .peek-track::-webkit-scrollbar{ display:none; }
+    .peek-slide{ flex:0 0 64%; max-width:260px; scroll-snap-align:center; position:relative; border:0; padding:0; background:none; cursor:zoom-in;
+      transform:scale(.86) rotate(var(--tilt,0deg)); opacity:.55; transition:transform .45s cubic-bezier(.2,.8,.2,1), opacity .45s; }
+    .peek-slide:nth-child(odd){ --tilt:-2deg; } .peek-slide:nth-child(even){ --tilt:2deg; }
+    .peek-slide.is-active{ transform:scale(1) rotate(0); opacity:1; }
+    .peek-slide img{ display:block; width:100%; height:auto; border-radius:6px; background:#fff;
+      box-shadow:0 18px 40px rgba(0,0,0,.45), 0 0 0 1px rgba(255,255,255,.08); }
+    .peek-slide.is-active img{ box-shadow:0 22px 50px rgba(0,0,0,.5), 0 0 38px rgba(222,170,48,.45); }
+    .peek-chip{ position:absolute; top:-14px; right:50%; transform:translateX(50%); white-space:nowrap; z-index:2;
+      background:#dea930; color:#0c1428; font-weight:800; font-size:.8rem; padding:.28rem .8rem; border-radius:999px; box-shadow:0 6px 16px rgba(0,0,0,.35); }
+    .peek-nav{ display:flex; align-items:center; justify-content:center; gap:14px; margin-top:.4rem; }
+    .peek-btn{ width:42px; height:42px; border-radius:50%; border:2px solid rgba(246,236,214,.5); background:transparent; color:#f6ecd6; font-size:1.1rem; line-height:1; }
+    .peek-btn:hover{ background:rgba(246,236,214,.1); }
+    /* the progress bar is a little menorah: it fills up as you move through the pages */
+    .peek-menorah{ display:flex; align-items:flex-end; gap:5px; direction:ltr; }
+    .peek-menorah i{ width:14px; height:14px; border-radius:3px; border:2px solid #40aad2; transition:background .35s, border-color .35s, box-shadow .35s; }
+    .peek-menorah i.shamash{ margin-bottom:9px; }
+    .peek-menorah i.lit{ background:#dea930; border-color:#dea930; box-shadow:0 0 10px rgba(222,170,48,.8); }
+    .peek-box{ position:fixed; inset:0; z-index:2000; display:none; align-items:center; justify-content:center; background:rgba(8,12,24,.94); padding:16px; }
+    .peek-box.open{ display:flex; }
+    .peek-box img{ max-width:100%; max-height:100%; border-radius:6px; box-shadow:0 20px 60px rgba(0,0,0,.6); background:#fff; }
+    .peek-box button{ position:absolute; background:rgba(255,255,255,.12); color:#fff; border:0; width:46px; height:46px; border-radius:50%; font-size:1.3rem; }
+    .peek-box .x{ top:14px; left:14px; } .peek-box .prev{ right:10px; top:50%; } .peek-box .next{ left:10px; top:50%; }
+    @media (prefers-reduced-motion: reduce){ .peek-slide{ transition:none; } .peek-track{ scroll-behavior:auto; } }
+  </style>
 </head>
 <body>
 
@@ -87,13 +127,18 @@
           שמונה לילות. שמונה להבות קטנות. ספר חם אחד לפתוח ליד החנוכייה.
         </p>
         <div class="d-flex flex-wrap gap-3 justify-content-center justify-content-lg-start">
-          <a href="https://payhip.com/b/wuDV1" target="_blank" rel="noopener"
+          <a href="https://bookpod.co.il/book/%D7%94%D7%90%D7%95%D7%A8-%D7%9E%D7%AA%D7%97%D7%99%D7%9C-%D7%91%D7%A7%D7%98%D7%9F-36532" target="_blank" rel="noopener"
              class="btn btn-cta btn-lg px-5"
+             aria-label="לרכישת הספר המודפס ב-49 שקלים">
+            ספר מודפס – 49 ש״ח
+          </a>
+          <a href="https://payhip.com/b/wuDV1" target="_blank" rel="noopener"
+             class="btn btn-ghost btn-lg px-4"
              aria-label="לרכישת הספר הדיגיטלי ב-18 שקלים">
-            לרכישה – 18 ש״ח
+            ספר דיגיטלי – 18 ש״ח
           </a>
         </div>
-        <p class="small mt-3 mb-0" style="opacity:.85;">ספר דיגיטלי: PDF ו-EPUB, נשלחים במייל מיד אחרי התשלום</p>
+        <p class="small mt-3 mb-0" style="opacity:.85;">מודפס בצבע מלא ונשלח עד הבית · הדיגיטלי (PDF ו-EPUB) נשלח במייל מיד אחרי התשלום</p>
       </div>
 
       <div class="col-lg-3 order-1 order-lg-2 text-center">
@@ -141,29 +186,59 @@
 
               <div class="text-center my-4">
                 <img src="../img/lightbook/about.jpg" alt="מה יש בכל לילה: סיפור, מן המסורת, לימוד, כיוונים לשיחה, חידון הלילה, אור קטן ולמזכרת"
-                     class="img-fluid" style="max-width:560px; border-radius:12px;" loading="lazy" decoding="async" width="1000" height="1250" />
+                     class="img-fluid" style="width:100%; max-width:560px; border-radius:12px;" loading="lazy" decoding="async" width="1000" height="1250" />
               </div>
 
-              <h2>טעימה מהספר</h2>
-              <div class="text-center my-3">
-                <img src="../img/lightbook/sample.jpg" alt="שלושה עמודים מהספר: פתיחת הלילה הראשון, כיוונים לשיחה וחידון, ודף למזכרת"
-                     class="img-fluid" style="border-radius:12px;" loading="lazy" decoding="async" width="1400" height="817" />
+              <section class="peek" aria-labelledby="peek-heading">
+                <div class="peek-head">
+                  <h2 id="peek-heading">הציצו פנימה</h2>
+                  <p>החליקו בין העמודים · לחצו להגדלה</p>
+                </div>
+                <div class="peek-track" id="peekTrack">
+                  <button type="button" class="peek-slide" data-i="0"><span class="peek-chip">הלילה הראשון</span><img src="../img/lightbook/pages/night1.jpg" alt="עמוד הפתיחה של הלילה הראשון: האור מתחיל בקטן" loading="lazy" decoding="async" width="935" height="1445" /></button>
+                  <button type="button" class="peek-slide" data-i="1"><span class="peek-chip">כיוונים לשיחה וחידון</span><img src="../img/lightbook/pages/talk-quiz.jpg" alt="עמוד עם כיוונים לשיחה לכל הגילים ולילדים, חידון הלילה ואור קטן" loading="lazy" decoding="async" width="935" height="1445" /></button>
+                  <button type="button" class="peek-slide" data-i="2"><span class="peek-chip">דף למזכרת</span><img src="../img/lightbook/pages/keepsake.jpg" alt="דף למזכרת: תאריך, איפה היינו, מי היה איתנו, למי התגעגענו" loading="lazy" decoding="async" width="935" height="1445" /></button>
+                  <button type="button" class="peek-slide" data-i="3"><span class="peek-chip">ברכות ההדלקה</span><img src="../img/lightbook/pages/blessings.jpg" alt="ברכות ההדלקה בניקוד מלא" loading="lazy" decoding="async" width="935" height="1445" /></button>
+                  <button type="button" class="peek-slide" data-i="4"><span class="peek-chip">הלילה השמיני</span><img src="../img/lightbook/pages/night8.jpg" alt="עמוד הפתיחה של הלילה השמיני: זאת חנוכה" loading="lazy" decoding="async" width="935" height="1445" /></button>
+                  <button type="button" class="peek-slide" data-i="5"><span class="peek-chip">הנר התשיעי: השמש</span><img src="../img/lightbook/pages/shamash.jpg" alt="עמוד הפתיחה של פרק השמש" loading="lazy" decoding="async" width="935" height="1445" /></button>
+                </div>
+                <div class="peek-nav">
+                  <button type="button" class="peek-btn" id="peekPrev" aria-label="העמוד הקודם"><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+                  <div class="peek-menorah" id="peekMenorah" aria-hidden="true"></div>
+                  <button type="button" class="peek-btn" id="peekNext" aria-label="העמוד הבא"><i class="bi bi-chevron-left" aria-hidden="true"></i></button>
+                </div>
+              </section>
+
+              <div class="peek-box" id="peekBox" role="dialog" aria-modal="true" aria-label="עמוד מהספר בהגדלה">
+                <img id="peekBig" src="" alt="" />
+                <button type="button" class="x" id="peekClose" aria-label="סגירה">&#10005;</button>
+                <button type="button" class="prev" id="peekBoxPrev" aria-label="העמוד הקודם"><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+                <button type="button" class="next" id="peekBoxNext" aria-label="העמוד הבא"><i class="bi bi-chevron-left" aria-hidden="true"></i></button>
               </div>
 
               <h2>מה תקבלו</h2>
               <p>
-                מיד אחרי התשלום יגיעו אליכם במייל שני קבצים: <strong>PDF</strong> – לקריאה בטלפון, בטאבלט או במחשב,
+                <strong>ספר מודפס</strong> – בצבע מלא, בכריכה רכה, 56 עמודים. מודפס במיוחד בשבילכם ב<a href="https://bookpod.co.il/book/%D7%94%D7%90%D7%95%D7%A8-%D7%9E%D7%AA%D7%97%D7%99%D7%9C-%D7%91%D7%A7%D7%98%D7%9F-36532" target="_blank" rel="noopener">בוקפוד</a> ונשלח עד הבית. מתנה טובה לשולחן החג, לסבא ולסבתא, או למשפחה שאתם מוזמנים אליה.
+              </p>
+              <p>
+                <strong>ספר דיגיטלי</strong> – מיד אחרי התשלום יגיעו אליכם במייל שני קבצים: <strong>PDF</strong> – לקריאה בטלפון, בטאבלט או במחשב,
                 ואפשר גם להדפיס בבית; ו-<strong>EPUB</strong> – לאפליקציות קריאה של ספרים דיגיטליים.
               </p>
 
               <div class="text-center mt-5 p-4" style="background:#f0f4ff; border-radius:14px; border:1px solid #d0dbff;">
-                <p class="fw-bold fs-5 mb-1">עשר דקות בכל לילה. זיכרונות לשנים.</p>
-                <p class="mb-3">ספר דיגיטלי – 18 ש״ח</p>
-                <a href="https://payhip.com/b/wuDV1" target="_blank" rel="noopener"
-                   class="btn btn-cta btn-lg px-5 text-white"
-                   aria-label="לרכישת הספר הדיגיטלי ב-18 שקלים">
-                  לרכישה – 18 ש״ח
-                </a>
+                <p class="fw-bold fs-5 mb-3">עשר דקות בכל לילה. זיכרונות לשנים.</p>
+                <div class="d-flex flex-wrap gap-3 justify-content-center">
+                  <a href="https://bookpod.co.il/book/%D7%94%D7%90%D7%95%D7%A8-%D7%9E%D7%AA%D7%97%D7%99%D7%9C-%D7%91%D7%A7%D7%98%D7%9F-36532" target="_blank" rel="noopener"
+                     class="btn btn-cta btn-lg px-5 text-white"
+                     aria-label="לרכישת הספר המודפס ב-49 שקלים">
+                    ספר מודפס – 49 ש״ח
+                  </a>
+                  <a href="https://payhip.com/b/wuDV1" target="_blank" rel="noopener"
+                     class="btn btn-outline-primary btn-lg px-4"
+                     aria-label="לרכישת הספר הדיגיטלי ב-18 שקלים">
+                    ספר דיגיטלי – 18 ש״ח
+                  </a>
+                </div>
               </div>
 
               <h2 class="mt-5">In English: Light Starts Small</h2>
@@ -173,8 +248,11 @@
                        class="img-fluid" style="max-width:180px; border-radius:8px; box-shadow:0 8px 30px rgba(0,0,0,.25);" loading="lazy" decoding="async" width="180" height="288" />
                 </div>
                 <div class="col-md-9" style="text-align:left;">
-                  <p class="mb-3"><strong>Light Starts Small: A Hanukkah Family Companion</strong> – the English edition, now on Amazon Kindle (free with Kindle Unlimited).</p>
-                  <a href="https://www.amazon.com/dp/B0H9NQBRRB" target="_blank" rel="noopener" class="btn btn-cta px-4 text-white">Get it on Amazon</a>
+                  <p class="mb-3"><strong>Light Starts Small: A Hanukkah Family Companion</strong> – the English edition. In Israel, order the full-color paperback from BookPod, shipped to your door. Abroad, it's on Amazon, in Kindle (free with Kindle Unlimited) and paperback.</p>
+                  <div class="d-flex flex-wrap gap-2">
+                    <a href="https://bookpod.co.il/book/light-starts-small-36533" target="_blank" rel="noopener" class="btn btn-cta px-4 text-white">Paperback in Israel – ₪59</a>
+                    <a href="https://www.amazon.com/dp/B0H9NQBRRB" target="_blank" rel="noopener" class="btn btn-outline-primary px-4">Get it on Amazon</a>
+                  </div>
                 </div>
               </div>
 
@@ -244,6 +322,98 @@
   function shareByEmail() {
     window.location.href = `mailto:?subject=${PAGE_TITLE}&body=${PAGE_URL}`;
   }
+</script>
+<script>
+  // "Peek inside": swipeable pages, a menorah that fills up as you go, tap to enlarge
+  (function () {
+    const track = document.getElementById('peekTrack');
+    if (!track) return;
+    const slides = [...track.querySelectorAll('.peek-slide')];
+    const menorah = document.getElementById('peekMenorah');
+    const box = document.getElementById('peekBox'), big = document.getElementById('peekBig');
+    let current = 0;
+
+    // 4 candles, shamash, 4 candles (left to right on screen)
+    for (let k = 0; k < 9; k++) {
+      const c = document.createElement('i');
+      if (k === 4) c.className = 'shamash';
+      menorah.appendChild(c);
+    }
+    const candles = [...menorah.children];
+    // candles are lit from right to left, like a real menorah
+    const order = [8, 7, 6, 5, 3, 2, 1, 0];
+
+    function paint(i) {
+      current = i;
+      slides.forEach((s, k) => s.classList.toggle('is-active', k === i));
+      const lit = Math.max(1, Math.round((i + 1) / slides.length * 8));
+      candles.forEach(c => c.classList.remove('lit'));
+      candles[4].classList.add('lit');
+      order.slice(0, lit).forEach(k => candles[k].classList.add('lit'));
+    }
+    function go(i) {
+      i = (i + slides.length) % slides.length;
+      slides[i].scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+      paint(i);
+    }
+
+    // whichever page is closest to the middle is the active one
+    let raf;
+    track.addEventListener('scroll', () => {
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(() => {
+        const mid = track.getBoundingClientRect().left + track.clientWidth / 2;
+        let best = 0, dist = Infinity;
+        slides.forEach((s, k) => {
+          const r = s.getBoundingClientRect(), d = Math.abs(r.left + r.width / 2 - mid);
+          if (d < dist) { dist = d; best = k; }
+        });
+        if (best !== current) paint(best);
+      });
+    }, { passive: true });
+
+    document.getElementById('peekNext').addEventListener('click', () => go(current + 1));
+    document.getElementById('peekPrev').addEventListener('click', () => go(current - 1));
+
+    function openBox(i) {
+      current = i;
+      big.src = slides[i].querySelector('img').src;
+      big.alt = slides[i].querySelector('img').alt;
+      box.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeBox() {
+      box.classList.remove('open');
+      document.body.style.overflow = '';
+      go(current);
+    }
+    function step(d) { openBox((current + d + slides.length) % slides.length); }
+
+    slides.forEach((s, k) => s.addEventListener('click', () => {
+      if (k !== current) { go(k); return; }   // first tap brings a side page to the middle
+      openBox(k);
+    }));
+    document.getElementById('peekClose').addEventListener('click', closeBox);
+    document.getElementById('peekBoxNext').addEventListener('click', e => { e.stopPropagation(); step(1); });
+    document.getElementById('peekBoxPrev').addEventListener('click', e => { e.stopPropagation(); step(-1); });
+    box.addEventListener('click', e => { if (e.target === box) closeBox(); });
+    document.addEventListener('keydown', e => {
+      if (!box.classList.contains('open')) return;
+      if (e.key === 'Escape') closeBox();
+      if (e.key === 'ArrowLeft') step(1);
+      if (e.key === 'ArrowRight') step(-1);
+    });
+    // swipe inside the enlarged view
+    let x0 = null;
+    box.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, { passive: true });
+    box.addEventListener('touchend', e => {
+      if (x0 === null) return;
+      const dx = e.changedTouches[0].clientX - x0; x0 = null;
+      if (Math.abs(dx) > 50) step(dx > 0 ? 1 : -1);   // RTL: the next page comes from the left, so swipe right
+    });
+
+    paint(0);
+  })();
 </script>
 
 </body>
