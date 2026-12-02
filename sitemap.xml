@@ -92,7 +92,13 @@
 
   <url>
     <loc>https://rabbiyos.com/posts/light.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://rabbiyos.com/en/light.html</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.9</priority>
   </url>
