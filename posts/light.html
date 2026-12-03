@@ -96,6 +96,19 @@
         "availability": "https://schema.org/InStock",
         "url": "https://bookpod.co.il/book/light-starts-small-36533"
       }
+    },
+    {
+      "@type": "Book",
+      "name": "Το φως ξεκινά από τα μικρά",
+      "bookFormat": "https://schema.org/EBook",
+      "inLanguage": "el",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://payhip.com/b/DVCYB"
+      }
     }
   ]
 }
@@ -183,6 +196,10 @@
     .picker .lead-sm{ text-align:center; color:var(--muted,#6b7280); margin-bottom:1.8rem; }
     .pick-step{ margin-bottom:1.4rem; }
     .pick-step.is-hidden{ display:none; }
+    .pick-opts.pick-opts--3{ grid-template-columns:repeat(3,1fr); }
+    @media (max-width:767.98px){ .pick-opts.pick-opts--3{ grid-template-columns:repeat(3,1fr); gap:8px; } #picker .pick-opt{ padding:2.1rem .6rem .8rem; font-size:.95rem; line-height:1.25; } #picker .pick-opt small{ font-size:.74rem; margin-top:.2rem; } #picker .pick-opt .ico{ display:none; } #picker .pick-opt .tick{ position:absolute; left:50%; right:auto; transform:translateX(-50%); top:8px; } #picker .pick-opt > span:not(.tick){ width:100%; text-align:center; } }
+    .pick-result{ text-align:start; }
+    .pick-result[dir="ltr"] .price{ direction:ltr; }
     .pick-q{ font-weight:800; margin-bottom:.6rem; display:flex; align-items:center; gap:.5rem; }
     .pick-q .num{ width:28px; height:28px; border-radius:50%; background:#0c1428; color:#dea930; display:inline-flex; align-items:center; justify-content:center; font-size:.9rem; }
     .pick-opts{ display:grid; grid-template-columns:1fr 1fr; gap:12px; }
@@ -276,9 +293,10 @@
 
             <div class="pick-step">
               <div class="pick-q"><span class="num">1</span> באיזו שפה?</div>
-              <div class="pick-opts">
+              <div class="pick-opts pick-opts--3">
                 <label class="pick-opt"><input type="radio" name="lang" value="he" checked><i class="bi bi-book ico" aria-hidden="true"></i><span>עברית<small>האור מתחיל בקטן</small></span><span class="tick"><i class="bi bi-check-lg" aria-hidden="true"></i></span></label>
                 <label class="pick-opt"><input type="radio" name="lang" value="en"><i class="bi bi-globe2 ico" aria-hidden="true"></i><span lang="en">English<small>Light Starts Small</small></span><span class="tick"><i class="bi bi-check-lg" aria-hidden="true"></i></span></label>
+                <label class="pick-opt"><input type="radio" name="lang" value="el"><i class="bi bi-globe-europe-africa ico" aria-hidden="true"></i><span lang="el">Ελληνικά<small>Το φως ξεκινά από τα μικρά</small></span><span class="tick"><i class="bi bi-check-lg" aria-hidden="true"></i></span></label>
               </div>
             </div>
 
@@ -321,6 +339,7 @@
                   <tr><td>English · paperback · Israel</td><td><a href="https://bookpod.co.il/book/light-starts-small-36533" target="_blank" rel="noopener">BookPod</a></td><td class="p">59 ש״ח*</td></tr>
                   <tr><td>English · paperback · abroad</td><td><a href="https://www.amazon.com/dp/B0HTFDCTF5" target="_blank" rel="noopener">Amazon</a></td><td class="p">$9.99</td></tr>
                   <tr><td>English · Kindle</td><td><a href="https://www.amazon.com/dp/B0H9NQBRRB" target="_blank" rel="noopener">Amazon</a></td><td class="p">$4.99<br><small class="fw-normal">חינם ב-Kindle Unlimited</small></td></tr>
+                  <tr><td lang="el">Ελληνικά · ψηφιακό (PDF)</td><td><a href="https://payhip.com/b/DVCYB" target="_blank" rel="noopener">Payhip</a></td><td class="p">חינם</td></tr>
                 </tbody>
               </table>
               <p class="small text-muted mt-2 mb-0">* בהזמנה מבוקפוד: בתוספת 18 ש״ח משלוח. במחירי אמזון המשלוח מחושב בקופה.</p>
@@ -429,6 +448,20 @@
                     <a href="https://www.amazon.com/dp/B0H9NQBRRB" target="_blank" rel="noopener" class="btn btn-soft px-4">Get it on Amazon</a>
                   </div>
                   <p class="small text-muted mt-2 mb-0">* plus ₪18 shipping</p>
+                </div>
+              </div>
+
+              <h2 class="mt-5" dir="ltr" lang="el" style="text-align:left;">Στα ελληνικά: Το φως ξεκινά από τα μικρά</h2>
+              <div class="row align-items-center g-4" dir="ltr" lang="el">
+                <div class="col-md-3 text-center">
+                  <img src="../img/lightbook/cover-el.jpg" alt="Το φως ξεκινά από τα μικρά: Οικογενειακό βιβλίο για τις οκτώ νύχτες της Χανουκά"
+                       class="img-fluid" style="max-width:180px; border-radius:8px; box-shadow:0 8px 30px rgba(0,0,0,.25);" loading="lazy" decoding="async" width="180" height="288" />
+                </div>
+                <div class="col-md-9" style="text-align:left;">
+                  <p class="mb-3">Η ελληνική έκδοση, δωρεάν σε PDF, έτοιμη για εκτύπωση. Η μετάφραση έγινε με τη βοήθεια του Claude AI.</p>
+                  <div class="d-flex flex-wrap gap-2">
+                    <a href="https://payhip.com/b/DVCYB" target="_blank" rel="noopener" class="btn btn-cta px-4 text-white">Δωρεάν λήψη</a>
+                  </div>
                 </div>
               </div>
 
@@ -597,7 +630,7 @@
   (function () {
     const root = document.getElementById('picker');
     if (!root) return;
-    const HE = '../img/lightbook/cover-he.jpg', EN = '../img/lightbook/cover-en.jpg';
+    const HE = '../img/lightbook/cover-he.jpg', EN = '../img/lightbook/cover-en.jpg', EL = '../img/lightbook/cover-el.jpg';
     const BP_HE = 'https://bookpod.co.il/book/%D7%94%D7%90%D7%95%D7%A8-%D7%9E%D7%AA%D7%97%D7%99%D7%9C-%D7%91%D7%A7%D7%98%D7%9F-36532';
     const E = {
       'he-print-il':      { cover: HE, what: 'ספר מודפס, בצבע מלא', title: 'האור מתחיל בקטן', price: '49 ש״ח*', note: 'מודפס במיוחד בשבילכם ונשלח עד הבית, דרך בוקפוד. * בתוספת 18 ש״ח משלוח.', url: BP_HE, cta: 'להזמנה בבוקפוד' },
@@ -605,17 +638,22 @@
       'he-digital':       { cover: HE, what: 'ספר דיגיטלי: PDF ו-EPUB', title: 'האור מתחיל בקטן', price: '18 ש״ח', note: 'נשלח במייל מיד אחרי התשלום, לכל מקום בעולם. מעדיפים קינדל? הוא באמזון ב-$4.99.', url: 'https://payhip.com/b/wuDV1', cta: 'לרכישה עכשיו' },
       'en-print-il':      { cover: EN, what: 'Full-color paperback', title: 'Light Starts Small', price: '59 ש״ח*', note: 'Printed for you and shipped to your door in Israel, via BookPod. * Plus ₪18 shipping.', url: 'https://bookpod.co.il/book/light-starts-small-36533', cta: 'Order on BookPod' },
       'en-print-abroad':  { cover: EN, what: 'Paperback', title: 'Light Starts Small', price: '$9.99', note: 'Ships from Amazon.', url: 'https://www.amazon.com/dp/B0HTFDCTF5', cta: 'Order on Amazon' },
-      'en-digital':       { cover: EN, what: 'Kindle eBook', title: 'Light Starts Small', price: '$4.99', note: 'Free with Kindle Unlimited. Read it on any phone with the Kindle app.', url: 'https://www.amazon.com/dp/B0H9NQBRRB', cta: 'Get it on Amazon' }
+      'en-digital':       { cover: EN, what: 'Kindle eBook', title: 'Light Starts Small', price: '$4.99', note: 'Free with Kindle Unlimited. Read it on any phone with the Kindle app.', url: 'https://www.amazon.com/dp/B0H9NQBRRB', cta: 'Get it on Amazon' },
+      'el-digital':       { cover: EL, what: 'Ψηφιακό βιβλίο (PDF)', title: 'Το φως ξεκινά από τα μικρά', price: 'Δωρεάν', note: 'Για τους φίλους μας στην Ελλάδα. Κατεβάστε το αμέσως.', url: 'https://payhip.com/b/DVCYB', cta: 'Δωρεάν λήψη' }
     };
     const $ = id => document.getElementById(id);
+    const fmtStep = root.querySelectorAll('.pick-step')[1];
     const whereStep = root.querySelectorAll('.pick-step')[2];
     function val(n) { return root.querySelector('input[name="' + n + '"]:checked').value; }
     function update() {
       const lang = val('lang'), fmt = val('fmt');
-      whereStep.classList.toggle('is-hidden', fmt === 'digital');   // a digital book goes anywhere
-      const key = fmt === 'digital' ? lang + '-digital' : lang + '-print-' + val('where');
+      const isEl = lang === 'el';                                     // Greek: free PDF only
+      fmtStep.classList.toggle('is-hidden', isEl);
+      whereStep.classList.toggle('is-hidden', isEl || fmt === 'digital');   // a digital book goes anywhere
+      const key = isEl ? 'el-digital' : (fmt === 'digital' ? lang + '-digital' : lang + '-print-' + val('where'));
       const e = E[key];
-      const isEn = lang === 'en';
+      const isEn = lang === 'en' || isEl;
+      root.querySelector('.pick-result').dir = isEn ? 'ltr' : 'rtl';
       $('pickCover').src = e.cover;
       ['pickWhat', 'pickTitle', 'pickNote', 'pickGo'].forEach(id => { $(id).dir = isEn ? 'ltr' : 'rtl'; });
       $('pickWhat').textContent = e.what;
@@ -624,6 +662,7 @@
       $('pickNote').textContent = e.note;
       $('pickGo').href = e.url;
       $('pickGo').textContent = e.cta;
+      ['pickWhat', 'pickTitle', 'pickNote', 'pickGo'].forEach(id => { $(id).lang = isEl ? 'el' : (lang === 'en' ? 'en' : 'he'); });
     }
     root.addEventListener('change', update);
     update();
