@@ -1,14 +1,205 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="utf-8" />
+  <link rel="icon" href="/img/favicon.ico" type="image/x-icon" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- ═══ SEO Primary ═══ -->
+  <title>Contact | Rabbi Yosef Baruch Fromer: weddings, bar/bat mitzvah, lectures</title>
+  <meta name="description" content="Contact Rabbi Yosef Baruch Fromer for traditional weddings, bar and bat mitzvah ceremonies, lectures and rabbinic counsel. WhatsApp, email or book a call." />
   <meta name="robots" content="noindex, follow" />
-  <meta http-equiv="refresh" content="0; url=/contact" />
-  <link rel="canonical" href="https://rabbiyos.com/contact" />
-  <title>Rabbi Yosef Baruch Fromer</title>
+  <meta name="author" content="Rabbi Yosef Baruch Fromer" />
+  <meta property="og:image" content="https://rabbiyos.com/img/og/contact.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta property="og:image:alt" content="Rabbi Yosef Baruch Fromer" />
+  <link rel="canonical" href="https://rabbiyos.com/en/contact" />
+  <link rel="alternate" hreflang="he" href="https://rabbiyos.com/contact" />
+  <link rel="alternate" hreflang="en" href="https://rabbiyos.com/en/contact" />
+  <link rel="alternate" hreflang="x-default" href="https://rabbiyos.com/contact" />
+
+  <!-- ═══ Open Graph ═══ -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:site_name" content="Rabbi Yosef Baruch Fromer" />
+  <meta property="og:title" content="Contact | Rabbi Yosef Baruch Fromer" />
+  <meta property="og:description" content="Get in touch about traditional weddings, bar/bat mitzvahs, lectures and rabbinic counsel." />
+  <meta property="og:url" content="https://rabbiyos.com/en/contact" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700;900&family=Playfair+Display:wght@600;700;800&family=Heebo:wght@300;400;500;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5.3 RTL -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+  <!-- Site CSS -->
+  <link rel="stylesheet" href="/css/site.css" />
 </head>
+
 <body>
-  <!-- Placeholder until the English version of this page is ready -->
-  <p>The English version of this page is coming soon. <a href="/contact">Continue to the current page</a>.</p>
+
+<div id="site-header"></div>
+
+<!-- ==================== HERO ==================== -->
+<section class="hero hero--sales" aria-label="Main heading" style="overflow:hidden;">
+  <div class="container">
+    <div class="row justify-content-center text-center">
+      <div class="col-lg-8">
+        <h1 id="contact-title" class="hero-title mb-3">Catch the Rabbi</h1>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <main id="main">
+
+<script>
+  const rabbi = document.getElementById('rabbi');
+  const rabbiImg = document.getElementById('rabbi-img');
+  const track = document.getElementById('rabbi-runner');
+  const msg = document.getElementById('catch-msg');
+
+  let pos = 50;
+  let direction = 1;
+  let speed = 0.35;
+  let caught = false;
+  let animFrame;
+
+  function animate() {
+    if (caught) return;
+    pos += direction * speed;
+    const maxPos = 88;
+    const minPos = 8;
+    if (pos >= maxPos) {
+      pos = maxPos;
+      direction = -1;
+      rabbiImg.style.transform = 'scaleX(1)';
+    }
+    if (pos <= minPos) {
+      pos = minPos;
+      direction = 1;
+      rabbiImg.style.transform = 'scaleX(-1)';
+    }
+    rabbi.style.left = pos + '%';
+    animFrame = requestAnimationFrame(animate);
+  }
+
+  animate();
+
+  function catchRabbi() {
+    if (caught) return;
+    caught = true;
+    cancelAnimationFrame(animFrame);
+    rabbiImg.style.transform = 'scaleX(1)';
+    msg.textContent = 'You caught me! I\'m listening now';
+    setTimeout(() => {
+      document.querySelector('.contact-form').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }, 900);
+  }
+
+  rabbi.addEventListener('mouseenter', catchRabbi);
+  rabbi.addEventListener('touchstart', catchRabbi, { passive: true });
+  rabbi.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') catchRabbi(); });
+</script>
+
+
+<!-- ==================== CONTACT FORM ==================== -->
+<section class="section section-alt" aria-labelledby="contact-title">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-7">
+
+        <form class="contact-form" novalidate aria-label="Contact form">
+
+          <div class="mb-3">
+            <label for="cf-name" class="form-label">Full name</label>
+            <input type="text" class="form-control" id="cf-name"
+              placeholder="Your name" required
+              autocomplete="name" />
+          </div>
+
+          <div class="mb-3">
+            <label for="cf-phone" class="form-label">Phone</label>
+            <input type="tel" class="form-control" id="cf-phone"
+              placeholder="05x-xxxxxxx" required
+              autocomplete="tel" inputmode="tel" />
+          </div>
+
+          <div class="mb-4">
+            <label for="cf-msg" class="form-label">How can I help?</label>
+            <textarea class="form-control" id="cf-msg" rows="4" placeholder="Tell me a little..."></textarea>
+          </div>
+
+          <div class="contact-actions d-flex flex-column flex-sm-row gap-3">
+            <button type="button" class="btn btn-success btn-lg flex-fill" id="sendWhatsappBtn">
+              <i class="bi bi-whatsapp" aria-hidden="true"></i> Send on WhatsApp
+            </button>
+            <button type="button" class="btn btn-ghost btn-lg flex-fill" id="sendEmailBtn">
+              <i class="bi bi-envelope" aria-hidden="true"></i> Send by email
+            </button>
+            <a href="https://calendly.com/rabbiyos/talk1hr" target="_blank" rel="noopener noreferrer"
+               class="btn btn-ghost btn-lg flex-fill">
+              <i class="bi bi-calendar-check" aria-hidden="true"></i> Book a call
+            </a>
+          </div>
+
+        </form>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ==================== FOOTER ==================== -->
+</main>
+
+  <div id="site-footer"></div>
+
+<!-- JS -->
+<script src="/js/layout.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  function getFormData() {
+    return {
+      name: document.getElementById('cf-name')?.value.trim() || '',
+      phone: document.getElementById('cf-phone')?.value.trim() || '',
+      message: document.getElementById('cf-msg')?.value.trim() || ''
+    };
+  }
+
+  function validateForm(data) {
+    if (!data.name) { alert('Please enter your name.'); return false; }
+    if (!data.phone) { alert('Please enter your phone number.'); return false; }
+    return true;
+  }
+
+  function buildMessage(data) {
+    return `Hello Yos,\n\nName: ${data.name}\nPhone: ${data.phone}\nMessage: ${data.message || '-'}`;
+  }
+
+  document.getElementById('sendWhatsappBtn').addEventListener('click', function () {
+    const data = getFormData();
+    if (!validateForm(data)) return;
+    const text = encodeURIComponent(buildMessage(data));
+    window.open(`https://wa.me/972544970054?text=${text}`, '_blank', 'noopener,noreferrer');
+  });
+
+  document.getElementById('sendEmailBtn').addEventListener('click', function () {
+    const data = getFormData();
+    if (!validateForm(data)) return;
+    const subject = encodeURIComponent(`Website inquiry – ${data.name}`);
+    const body = encodeURIComponent(buildMessage(data));
+    window.location.href = `mailto:terzis@gmail.com?subject=${subject}&body=${body}`;
+  });
+</script>
+
 </body>
 </html>

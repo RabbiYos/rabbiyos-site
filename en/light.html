@@ -2,7 +2,7 @@
 <html lang="en" dir="ltr">
 <head>
   <meta charset="utf-8" />
-  <link rel="icon" href="../img/favicon.ico" type="image/x-icon" />
+  <link rel="icon" href="/img/favicon.ico" type="image/x-icon" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <title>Light Starts Small: A Hanukkah Family Companion | Rabbi Yosef Baruch Fromer</title>
@@ -49,139 +49,96 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;700;800;900&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700;900&family=Playfair+Display:wght@600;700;800&family=Heebo:wght@300;400;500;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
-  <link rel="stylesheet" href="../css/site.css" />
+  <link rel="stylesheet" href="/css/site.css" />
 
   <style>
-    :root{ --navy:#0c1428; --navy2:#1c2a48; --gold:#dea930; --cream:#f6ecd6; --turq:#78c8e8; --turq2:#40aad2; }
-    body{ font-family:Heebo, system-ui, sans-serif; background:#eef2f6; color:#0f172a; }
-    .serif{ font-family:"Playfair Display", Georgia, serif; }
+    /* Book cover in the site hero */
+    .book-cover{ max-width:260px; width:100%; border-radius:10px; }
+    .hero-fine{ font-size:.92rem; color:#45566B; margin-top:1rem; }
+    .hero-fine a{ color:var(--coral-deep); }
+    .btn-cta small,.btn-ghost small{ font-weight:600; opacity:.8; }
 
-    /* top bar */
-    .topbar{ background:var(--navy); color:var(--cream); }
-    .topbar a{ color:var(--cream); text-decoration:none; }
-    .topbar .brand{ font-weight:800; letter-spacing:.2px; }
-    .topbar .he{ font-size:.9rem; opacity:.85; }
-
-    /* hero */
-    .lss-hero{ color:var(--cream); padding:64px 0 72px; position:relative; overflow:hidden;
-      background:radial-gradient(620px 360px at 72% 55%, rgba(222,170,48,.22), transparent 70%), linear-gradient(180deg,var(--navy) 0%,var(--navy2) 100%); }
-    .lss-hero h1{ font-size:clamp(2.6rem, 6vw, 4.2rem); line-height:1.02; font-weight:900; margin-bottom:.4rem; }
-    .lss-hero h1 .small-word{ color:var(--gold); }
-    .lss-hero .sub{ color:var(--turq); font-size:1.25rem; font-weight:700; margin-bottom:1rem; }
-    .lss-hero .hook{ font-size:1.15rem; max-width:34rem; opacity:.95; }
-    .lss-hero .cover{ max-width:280px; width:100%; border-radius:10px; box-shadow:0 24px 60px rgba(0,0,0,.55), 0 0 60px rgba(222,170,48,.25); }
-    .lss-hero .fine{ font-size:.9rem; opacity:.8; margin-top:1rem; }
-    .lss-hero .fine a{ color:var(--turq); }
-    .btn-gold{ background:var(--gold); color:var(--navy); border:0; border-radius:999px; font-weight:900; padding:.8rem 1.6rem; box-shadow:0 14px 30px rgba(222,170,48,.35); }
-    .btn-gold:hover{ background:#e9b844; color:var(--navy); transform:translateY(-1px); }
-    .btn-line{ border:2px solid rgba(246,236,214,.7); color:var(--cream); border-radius:999px; font-weight:800; padding:.75rem 1.5rem; background:rgba(255,255,255,.04); }
-    .btn-line:hover{ background:rgba(255,255,255,.12); color:#fff; }
-    .btn-gold small,.btn-line small{ font-weight:600; opacity:.8; }
-
-    /* sections */
-    .sec{ padding:64px 0; }
-    .sec h2{ font-weight:900; margin-bottom:.4rem; }
-    .sec .lead-sm{ color:#6b7280; margin-bottom:2rem; }
-    .card-soft{ background:#fff; border-radius:22px; box-shadow:0 20px 50px rgba(15,23,42,.08); padding:2.2rem; }
-
+    /* What's inside each night */
     .nightly{ display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
-    .nightly div{ background:#f8fafc; border:1px solid #e5e9f0; border-radius:16px; padding:1.1rem 1.1rem; }
-    .nightly i{ font-size:1.5rem; color:var(--turq2); }
-    .nightly b{ display:block; margin:.35rem 0 .15rem; }
-    .nightly span{ color:#6b7280; font-size:.95rem; }
+    .nightly > div{ background:var(--paper); border:1px solid var(--line); border-radius:18px; padding:1.1rem; }
+    .nightly i{ font-size:1.5rem; color:var(--navy); }
+    .nightly b{ display:block; margin:.35rem 0 .15rem; color:var(--navy); }
+    .nightly span{ color:var(--muted); font-size:.95rem; }
     @media (max-width:768px){ .nightly{ grid-template-columns:1fr 1fr; } }
     @media (max-width:420px){ .nightly{ grid-template-columns:1fr; } }
 
-    /* peek inside */
-    .peek{ position:relative; padding:2rem 0 1.6rem; border-radius:22px; overflow:hidden; color:var(--cream);
-      background:radial-gradient(520px 260px at 50% 55%, rgba(222,170,48,.22), transparent 70%), linear-gradient(180deg,var(--navy) 0%,var(--navy2) 100%); }
+    /* Peek inside */
+    .peek{ position:relative; padding:2rem 0 1.6rem; border-radius:24px; overflow:hidden; color:#fff;
+      background:radial-gradient(520px 260px at 50% 55%, rgba(242,165,65,.28), transparent 70%), linear-gradient(180deg,var(--navy) 0%,var(--navy-2) 100%); }
     .peek-head{ text-align:center; padding:0 1rem; }
-    .peek-head h2{ color:var(--cream); margin:0 0 .3rem; font-weight:900; }
-    .peek-head p{ margin:0; color:var(--turq); font-size:.95rem; }
+    .peek-head h2{ color:#fff; margin:0 0 .3rem; }
+    .peek-head p{ margin:0; color:var(--turq-light); font-size:.95rem; }
     .peek-track{ display:flex; gap:18px; overflow-x:auto; scroll-snap-type:x mandatory; padding:28px max(18%, calc(50% - 130px)); scrollbar-width:none; -webkit-overflow-scrolling:touch; }
     .peek-track::-webkit-scrollbar{ display:none; }
     .peek-slide{ flex:0 0 64%; max-width:260px; scroll-snap-align:center; position:relative; border:0; padding:0; background:none; cursor:zoom-in;
       transform:scale(.86) rotate(var(--tilt,0deg)); opacity:.55; transition:transform .45s cubic-bezier(.2,.8,.2,1), opacity .45s; }
     .peek-slide:nth-child(odd){ --tilt:-2deg; } .peek-slide:nth-child(even){ --tilt:2deg; }
     .peek-slide.is-active{ transform:scale(1) rotate(0); opacity:1; }
-    .peek-slide img{ display:block; width:100%; height:auto; border-radius:6px; background:#fff; box-shadow:0 18px 40px rgba(0,0,0,.45), 0 0 0 1px rgba(255,255,255,.08); }
-    .peek-slide.is-active img{ box-shadow:0 22px 50px rgba(0,0,0,.5), 0 0 38px rgba(222,170,48,.45); }
+    .peek-slide img{ display:block; width:100%; height:auto; border-radius:6px; background:#fff; box-shadow:0 18px 40px rgba(0,0,0,.35); }
+    .peek-slide.is-active img{ box-shadow:0 22px 50px rgba(0,0,0,.4), 0 0 38px rgba(242,165,65,.45); }
     .peek-chip{ position:absolute; top:-14px; left:50%; transform:translateX(-50%); white-space:nowrap; z-index:2;
-      background:var(--gold); color:var(--navy); font-weight:800; font-size:.8rem; padding:.28rem .8rem; border-radius:999px; box-shadow:0 6px 16px rgba(0,0,0,.35); }
+      background:var(--gold); color:#1B2B40; font-weight:800; font-size:.8rem; padding:.28rem .8rem; border-radius:999px; box-shadow:0 6px 16px rgba(0,0,0,.25); }
     .peek-nav{ display:flex; align-items:center; justify-content:center; gap:14px; margin-top:.4rem; }
-    .peek-btn{ width:42px; height:42px; border-radius:50%; border:2px solid rgba(246,236,214,.5); background:transparent; color:var(--cream); font-size:1.1rem; line-height:1; }
-    .peek-btn:hover{ background:rgba(246,236,214,.1); }
+    .peek-btn{ width:42px; height:42px; border-radius:50%; border:2px solid rgba(255,255,255,.5); background:transparent; color:#fff; font-size:1.1rem; line-height:1; }
+    .peek-btn:hover{ background:rgba(255,255,255,.12); }
     .peek-menorah{ display:flex; align-items:flex-end; gap:5px; }
-    .peek-menorah i{ width:14px; height:14px; border-radius:3px; border:2px solid var(--turq2); transition:background .35s, border-color .35s, box-shadow .35s; }
+    .peek-menorah i{ width:14px; height:14px; border-radius:3px; border:2px solid var(--turq-light); transition:background .35s, border-color .35s, box-shadow .35s; }
     .peek-menorah i.shamash{ margin-bottom:9px; }
-    .peek-menorah i.lit{ background:var(--gold); border-color:var(--gold); box-shadow:0 0 10px rgba(222,170,48,.8); }
-    .peek-box{ position:fixed; inset:0; z-index:2000; display:none; align-items:center; justify-content:center; background:rgba(8,12,24,.94); padding:16px; }
+    .peek-menorah i.lit{ background:var(--gold); border-color:var(--gold); box-shadow:0 0 10px rgba(242,165,65,.8); }
+    .peek-box{ position:fixed; inset:0; z-index:2000; display:none; align-items:center; justify-content:center; background:rgba(12,24,44,.94); padding:16px; }
     .peek-box.open{ display:flex; }
     .peek-box img{ max-width:100%; max-height:100%; border-radius:6px; box-shadow:0 20px 60px rgba(0,0,0,.6); background:#fff; }
-    .peek-box button{ position:absolute; background:rgba(255,255,255,.12); color:#fff; border:0; width:46px; height:46px; border-radius:50%; font-size:1.3rem; }
+    .peek-box button{ position:absolute; background:rgba(255,255,255,.14); color:#fff; border:0; width:46px; height:46px; border-radius:50%; font-size:1.3rem; }
     .peek-box .x{ top:14px; right:14px; } .peek-box .prev{ left:10px; top:50%; } .peek-box .next{ right:10px; top:50%; }
     @media (prefers-reduced-motion: reduce){ .peek-slide{ transition:none; } }
 
-    /* community */
-    .community{ border-radius:22px; padding:2.4rem; background:#fffaf0; border:2px solid #f1dfb0; }
-    .community h2{ font-weight:900; }
+    /* For your community */
     .community ul{ padding-left:1.1rem; margin:1rem 0 1.4rem; }
     .community li{ margin-bottom:.4rem; }
-    .btn-navy{ background:var(--navy); color:var(--cream); border-radius:999px; font-weight:800; padding:.75rem 1.5rem; border:0; }
-    .btn-navy:hover{ background:#1c2a48; color:#fff; }
-
-    /* author */
-    .author img{ width:140px; height:140px; border-radius:50%; object-fit:cover; border:4px solid var(--gold); box-shadow:0 12px 30px rgba(0,0,0,.18); }
-
-    /* final */
-    .final{ text-align:center; color:var(--cream); border-radius:22px; padding:3rem 1.5rem;
-      background:radial-gradient(520px 260px at 50% 40%, rgba(222,170,48,.25), transparent 70%), linear-gradient(180deg,var(--navy),var(--navy2)); }
-    .final .big{ font-size:clamp(1.6rem,4vw,2.3rem); font-weight:900; }
-    .foot{ text-align:center; color:#6b7280; font-size:.9rem; padding:2rem 0 3rem; }
-    .foot a{ color:#1f6f8f; }
+    .author-photo{ width:140px; height:140px; border-radius:50%; object-fit:cover; border:4px solid var(--gold); box-shadow:0 12px 30px rgba(0,0,0,.15); }
   </style>
 </head>
 <body>
 
-<a class="visually-hidden-focusable" href="#main">Skip to content</a>
+  <a class="visually-hidden-focusable" href="#main">Skip to content</a>
+  <div id="site-header"></div>
 
-<div class="topbar">
-  <div class="container d-flex justify-content-between align-items-center py-2">
-    <a class="brand" href="/">Rabbi Yosef Baruch Fromer</a>
-    <a class="he" href="../posts/light.html" lang="he">עברית</a>
-  </div>
-</div>
-
-<header class="lss-hero">
-  <div class="container">
-    <div class="row align-items-center g-5">
-      <div class="col-lg-7 order-2 order-lg-1 text-center text-lg-start">
-        <h1 class="serif">Light Starts <span class="small-word">Small</span></h1>
-        <div class="sub">A Hanukkah Family Companion</div>
-        <p class="hook mx-auto mx-lg-0">Eight nights. Eight small flames. One warm book to open beside the menorah, whether you grew up lighting candles or this is your first Hanukkah with a Jewish family you love.</p>
-        <div class="d-flex flex-wrap gap-3 justify-content-center justify-content-lg-start mt-4">
-          <a class="btn btn-gold btn-lg" href="https://www.amazon.com/dp/B0H9NQBRRB" target="_blank" rel="noopener">Kindle · $4.99 <small>· read tonight</small></a>
-          <a class="btn btn-line btn-lg" href="https://www.amazon.com/dp/B0HTFDCTF5" target="_blank" rel="noopener">Paperback · $9.99</a>
+  <header class="hero hero--sales" aria-label="Main heading">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-7 order-2 order-lg-1 text-center text-lg-start">
+          <p class="hero-kicker mb-3">New for Hanukkah · A family companion for the eight nights</p>
+          <h1 class="hero-title mb-4">
+            Light Starts <span class="accent">Small</span>
+            <span class="hero-lede">Eight nights. Eight small flames. One warm book to open beside the menorah, whether you grew up lighting candles or this is your first Hanukkah with a Jewish family you love.</span>
+          </h1>
+          <div class="d-flex justify-content-center justify-content-lg-start flex-wrap gap-3">
+            <a class="btn btn-cta btn-lg" href="https://www.amazon.com/dp/B0H9NQBRRB" target="_blank" rel="noopener">Kindle · $4.99 <small>· read tonight</small></a>
+            <a class="btn btn-ghost btn-lg" href="https://www.amazon.com/dp/B0HTFDCTF5" target="_blank" rel="noopener">Paperback · $9.99</a>
+          </div>
+          <p class="hero-fine mb-0">Free with Kindle Unlimited · No Hebrew needed<br>In Israel? <a href="https://bookpod.co.il/book/light-starts-small-36533" target="_blank" rel="noopener">Full-color paperback from BookPod, ₪59*</a> <span style="opacity:.75">(*plus ₪18 shipping)</span></p>
         </div>
-        <p class="fine">Free with Kindle Unlimited · No Hebrew needed<br>In Israel? <a href="https://bookpod.co.il/book/light-starts-small-36533" target="_blank" rel="noopener">Full-color paperback from BookPod, ₪59*</a> <span style="opacity:.75">(*plus ₪18 shipping)</span></p>
-      </div>
-      <div class="col-lg-5 order-1 order-lg-2 text-center">
-        <img class="cover" src="../img/lightbook/cover-en.jpg" alt="Light Starts Small: A Hanukkah Family Companion, by Rabbi Yosef Baruch Fromer" width="280" height="448" />
+        <div class="col-lg-5 order-1 order-lg-2 text-center">
+          <img class="book-cover" src="/img/lightbook/cover-en.jpg" alt="Light Starts Small: A Hanukkah Family Companion, by Rabbi Yosef Baruch Fromer" width="260" height="416" />
+        </div>
       </div>
     </div>
-  </div>
-</header>
+  </header>
 
-<main id="main">
+  <main id="main">
 
-  <section class="sec">
-    <div class="container">
-      <div class="card-soft">
-        <h2 class="text-center">Ten minutes a night. Memories for years.</h2>
-        <p class="lead-sm text-center">One short chapter for each of the eight nights, and a ninth for the shamash, the helper candle. Pick whatever fits tonight.</p>
+    <section class="section" aria-labelledby="nightly-title">
+      <div class="container">
+        <h2 id="nightly-title" class="section-title">Ten minutes a night. Memories for years.</h2>
+        <p class="section-subtitle">One short chapter for each of the eight nights, and a ninth for the shamash, the helper candle. Pick whatever fits tonight.</p>
         <div class="nightly">
           <div><i class="bi bi-book" aria-hidden="true"></i><b>Story</b><span>A true, often funny, personal story.</span></div>
           <div><i class="bi bi-journal-text" aria-hidden="true"></i><b>From Our Tradition</b><span>One short Jewish source, explained simply.</span></div>
@@ -190,25 +147,24 @@
           <div><i class="bi bi-stars" aria-hidden="true"></i><b>A Small Light</b><span>One easy act of kindness for tomorrow.</span></div>
           <div><i class="bi bi-pencil" aria-hidden="true"></i><b>Something to Keep</b><span>A page to write down tonight's memory.</span></div>
         </div>
-        <p class="text-center mt-4 mb-0" style="color:#6b7280">The blessings are in Hebrew, transliteration and English. Every reader is welcome at the table, including partners, grandparents and friends from other traditions.</p>
+        <p class="text-center mt-4 mb-0 text-muted">The blessings are in Hebrew, transliteration and English. Every reader is welcome at the table, including partners, grandparents and friends from other traditions.</p>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="pb-5">
-    <div class="container">
+    <section class="pb-5">
+      <div class="container">
       <section class="peek" aria-labelledby="peek-heading">
         <div class="peek-head">
           <h2 id="peek-heading">Peek inside</h2>
           <p>Swipe through the pages · tap to enlarge</p>
         </div>
         <div class="peek-track" id="peekTrack">
-          <button type="button" class="peek-slide"><span class="peek-chip">The First Night</span><img src="../img/lightbook/pages-en/night1.jpg" alt="Opening page of the first night: Light Starts Small" loading="lazy" decoding="async" width="900" height="1350" /></button>
-          <button type="button" class="peek-slide"><span class="peek-chip">Talk &amp; Quiz</span><img src="../img/lightbook/pages-en/talk-quiz.jpg" alt="Something to Talk About, Tonight's Quiz and A Small Light" loading="lazy" decoding="async" width="900" height="1350" /></button>
-          <button type="button" class="peek-slide"><span class="peek-chip">Something to Keep</span><img src="../img/lightbook/pages-en/keepsake.jpg" alt="A memory page for the first night" loading="lazy" decoding="async" width="900" height="1350" /></button>
-          <button type="button" class="peek-slide"><span class="peek-chip">The Blessings</span><img src="../img/lightbook/pages-en/blessings.jpg" alt="The Hanukkah blessings in Hebrew, transliteration and English" loading="lazy" decoding="async" width="900" height="1350" /></button>
-          <button type="button" class="peek-slide"><span class="peek-chip">The Eighth Night</span><img src="../img/lightbook/pages-en/night8.jpg" alt="Opening page of the eighth night: Zot Hanukkah" loading="lazy" decoding="async" width="900" height="1350" /></button>
-          <button type="button" class="peek-slide"><span class="peek-chip">The Shamash</span><img src="../img/lightbook/pages-en/shamash.jpg" alt="The ninth candle: the shamash" loading="lazy" decoding="async" width="900" height="1350" /></button>
+          <button type="button" class="peek-slide"><span class="peek-chip">The First Night</span><img src="/img/lightbook/pages-en/night1.jpg" alt="Opening page of the first night: Light Starts Small" loading="lazy" decoding="async" width="900" height="1350" /></button>
+          <button type="button" class="peek-slide"><span class="peek-chip">Talk &amp; Quiz</span><img src="/img/lightbook/pages-en/talk-quiz.jpg" alt="Something to Talk About, Tonight's Quiz and A Small Light" loading="lazy" decoding="async" width="900" height="1350" /></button>
+          <button type="button" class="peek-slide"><span class="peek-chip">Something to Keep</span><img src="/img/lightbook/pages-en/keepsake.jpg" alt="A memory page for the first night" loading="lazy" decoding="async" width="900" height="1350" /></button>
+          <button type="button" class="peek-slide"><span class="peek-chip">The Blessings</span><img src="/img/lightbook/pages-en/blessings.jpg" alt="The Hanukkah blessings in Hebrew, transliteration and English" loading="lazy" decoding="async" width="900" height="1350" /></button>
+          <button type="button" class="peek-slide"><span class="peek-chip">The Eighth Night</span><img src="/img/lightbook/pages-en/night8.jpg" alt="Opening page of the eighth night: Zot Hanukkah" loading="lazy" decoding="async" width="900" height="1350" /></button>
+          <button type="button" class="peek-slide"><span class="peek-chip">The Shamash</span><img src="/img/lightbook/pages-en/shamash.jpg" alt="The ninth candle: the shamash" loading="lazy" decoding="async" width="900" height="1350" /></button>
         </div>
         <div class="peek-nav">
           <button type="button" class="peek-btn" id="peekPrev" aria-label="Previous page"><i class="bi bi-chevron-left" aria-hidden="true"></i></button>
@@ -222,64 +178,60 @@
         <button type="button" class="prev" id="peekBoxPrev" aria-label="Previous page"><i class="bi bi-chevron-left" aria-hidden="true"></i></button>
         <button type="button" class="next" id="peekBoxNext" aria-label="Next page"><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-    </div>
-  </section>
+      </div>
+    </section>
 
-  <section class="sec pt-0">
-    <div class="container">
-      <div class="community">
+    <section class="section section-alt" aria-labelledby="community-title">
+      <div class="container community">
         <div class="row g-4 align-items-center">
           <div class="col-lg-8">
-            <h2>For your community</h2>
+            <h2 id="community-title" class="section-title text-start">For your community</h2>
             <p class="mb-0">Rabbis, educators and family-program leaders: this book was written to be shared.</p>
             <ul>
               <li><b>Share it with your families</b> in your Hanukkah email or newsletter. The Kindle edition arrives instantly, wherever they are.</li>
               <li><b>Ordering copies</b> for your congregation, school or Hebrew school? Write to me about a bulk order.</li>
               <li><b>Bring the book to life</b> with a Hanukkah family talk, in person or on Zoom.</li>
             </ul>
-            <a class="btn btn-navy" href="mailto:terzis@gmail.com?subject=Light%20Starts%20Small%20for%20our%20community">Write to Rabbi Yos</a>
+            <a class="btn btn-cta" href="mailto:terzis@gmail.com?subject=Light%20Starts%20Small%20for%20our%20community">Write to Rabbi Yos</a>
           </div>
           <div class="col-lg-4 text-center">
-            <img src="../img/lightbook/cover-en.jpg" alt="" style="max-width:170px; width:60%; border-radius:8px; box-shadow:0 16px 36px rgba(0,0,0,.25); transform:rotate(-3deg);" loading="lazy" width="170" height="272" />
+            <img src="/img/lightbook/cover-en.jpg" alt="" style="max-width:170px; width:60%; border-radius:8px; box-shadow:0 16px 36px rgba(0,0,0,.2); transform:rotate(-3deg);" loading="lazy" width="170" height="272" />
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="sec pt-0">
-    <div class="container">
-      <div class="card-soft author">
+    <section class="section" aria-labelledby="author-title">
+      <div class="container">
         <div class="row g-4 align-items-center">
-          <div class="col-md-3 text-center"><img src="../img/lightbook/author.jpg" alt="Rabbi Yosef Baruch Fromer" width="140" height="140" loading="lazy" /></div>
+          <div class="col-md-3 text-center"><img class="author-photo" src="/img/lightbook/author.jpg" alt="Rabbi Yosef Baruch Fromer" width="140" height="140" loading="lazy" /></div>
           <div class="col-md-9">
-            <h2 class="h3">About the author</h2>
-            <p class="mb-0">Rabbi Yosef Baruch Fromer ("Yos") is a Masorti (Conservative) rabbi from Haifa, Israel, and the grandson of Greek-Jewish Holocaust survivors who chose life and rebuilt, one small light at a time. He served as a tank commander in the Israeli Armored Corps. As a rabbi, he has officiated at hundreds of bar and bat mitzvahs, weddings and funerals, and he led the Magen Avraham congregation in Omer, in southern Israel, through the war that began on October 7. His stories are about hope, neighbors, and the people nobody notices.</p>
+            <h2 id="author-title" class="h3">About the author</h2>
+            <p class="mb-0">Rabbi Yosef Baruch Fromer ("Yos") is a Masorti (Conservative) rabbi from Haifa, Israel, and the grandson of Greek-Jewish Holocaust survivors who chose life and rebuilt, one small light at a time. He served as a tank commander in the Israeli Armored Corps. As a rabbi, he has officiated at hundreds of bar and bat mitzvahs, weddings and funerals, and he led the Magen Avraham congregation in Omer, in southern Israel, through the war that began on October 7. His stories are about hope, neighbors, and the people nobody notices. <a href="/en/about">More about me</a></p>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="pb-4">
-    <div class="container">
-      <div class="final">
-        <div class="big serif mb-2">Light starts small.</div>
-        <p class="mb-4" style="color:var(--turq)">Open it beside the menorah tonight.</p>
-        <div class="d-flex flex-wrap gap-3 justify-content-center">
-          <a class="btn btn-gold btn-lg" href="https://www.amazon.com/dp/B0H9NQBRRB" target="_blank" rel="noopener">Kindle · $4.99</a>
-          <a class="btn btn-line btn-lg" href="https://www.amazon.com/dp/B0HTFDCTF5" target="_blank" rel="noopener">Paperback · $9.99</a>
+    <section class="section cta-strip" aria-labelledby="final-title">
+      <div class="container">
+        <div class="cta-inner text-center">
+          <h2 id="final-title" class="section-title mb-2">Light starts small.</h2>
+          <p class="cta-text">Open it beside the menorah tonight.</p>
+          <div class="d-flex flex-wrap gap-3 justify-content-center">
+            <a class="btn btn-cta btn-lg" href="https://www.amazon.com/dp/B0H9NQBRRB" target="_blank" rel="noopener">Kindle · $4.99</a>
+            <a class="btn btn-ghost btn-lg" href="https://www.amazon.com/dp/B0HTFDCTF5" target="_blank" rel="noopener">Paperback · $9.99</a>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-</main>
+  </main>
 
-<footer class="foot">
-  © 2026 Rabbi Yosef Baruch Fromer · <a href="/">rabbiyos.com</a> · <a href="../posts/light.html" lang="he">המהדורה העברית: האור מתחיל בקטן</a>
-</footer>
+  <div id="site-footer"></div>
 
+  <script src="/js/layout.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script>
   // "Peek inside": swipeable pages, a menorah that fills up as you go, tap to enlarge
   (function () {

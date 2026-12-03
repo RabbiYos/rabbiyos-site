@@ -188,3 +188,13 @@
 .related-card .card-category,.related-card .card-link{ color:var(--turq-deep); }
 .related-card .card-title{ font-family:var(--serif); color:var(--navy); font-size:1.15rem; }
 @media (max-width:576px){ .share-bar{ border-radius:24px; } }
+
+/* English (LTR) posts */
+[dir="ltr"] .post-body ul,
+[dir="ltr"] .post-body ol{ padding-right:0; padding-left:1.4rem; }
+[dir="ltr"] .post-body blockquote{ border-right:0; border-left:3px solid var(--gold); border-radius:0 14px 14px 0; }
+
+/* Aegean palette: light hero */
+.hero .hero-subtitle{ color:#45566B !important; opacity:1; }
+.hero .post-meta,.hero .post-meta i{ color:#45566B !important; opacity:1; }
+.hero .badge-soft{ background:rgba(226,114,91,.14) !important; color:#C85A44 !important; }

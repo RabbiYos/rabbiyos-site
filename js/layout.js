@@ -20,6 +20,23 @@ function markCurrentPage() {
   });
 }
 
+// מתג שפה: מוביל לאותו דף בשפה השנייה
+function setLangSwitch() {
+  var raw = location.pathname;
+  var ext = /\.html$/.test(raw) ? '.html' : '';
+  var path = raw.replace(/\.html$/, '').replace(/\/index$/, '/');
+  var isEn = path === '/en' || path.indexOf('/en/') === 0;
+  var target;
+  if (isEn) {
+    target = path.replace(/^\/en/, '') || '/';
+    if (target === '/light') target = '/posts/light';
+  } else {
+    target = path === '/posts/light' ? '/en/light' : (path === '/' ? '/en/' : '/en' + path);
+  }
+  if (!/\/$/.test(target)) target += ext;
+  document.querySelectorAll('[data-lang-switch]').forEach(function (a) { a.setAttribute('href', target); });
+}
+
 // כניסה עדינה של סקשנים בגלילה (מכבד "תנועה מופחתת")
 function revealOnScroll() {
   if (!('IntersectionObserver' in window)) return;
@@ -45,5 +62,6 @@ document.addEventListener('DOMContentLoaded', async () => {
   await loadComponent('site-header', base + 'header.html');
   await loadComponent('site-footer', base + 'footer.html');
   markCurrentPage();
+  setLangSwitch();
   revealOnScroll();
 });
