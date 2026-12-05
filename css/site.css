@@ -1836,7 +1836,7 @@ a.service-card:hover{ transform:translateY(-4px); box-shadow:var(--shadow-hover)
   @page{ size:A4; margin:12mm; }
   html,body{ background:#fff !important; }
   body{ padding:0 !important; }
-  body > *:not(.print-sheet){ display:none !important; }
+  body:has(> .print-sheet) > *:not(.print-sheet){ display:none !important; }
   .print-sheet{
     display:block !important;
     direction:rtl;
@@ -2187,3 +2187,19 @@ html[lang="en"] .why-block .section-title{ font-weight:500; font-style:italic; }
 .hero-river{ position:relative; z-index:3; margin-top:60px !important; }
 .river-doves{ bottom:68px !important; z-index:4; }
 @media (max-width:991.98px){ .hero-river{ margin-top:66px !important; } .river-doves{ bottom:56px !important; } }
+
+/* Wedding checklist print: only the two lists */
+@media print{
+  body.print-checklist > *:not(main){ display:none !important; }
+  body.print-checklist main > *:not(.checklist-section){ display:none !important; }
+  body.print-checklist .checklist-section{ padding:0 !important; }
+  body.print-checklist .checklist-section .btn{ display:none !important; }
+  body.print-checklist .sticky-note{ break-inside:avoid; box-shadow:none !important; border:1px solid #EADFCF; }
+  body.print-checklist .checklist-section .row > [class*="col-"]{ flex:0 0 50% !important; width:50% !important; max-width:50% !important; }
+  body.print-checklist .checklist-section .row{ display:flex !important; flex-wrap:nowrap !important; }
+}
+@media print{ .reveal{ opacity:1 !important; transform:none !important; } }
+@media print{
+  body.print-checklist, body.print-checklist main{ min-height:0 !important; padding:0 !important; margin:0 !important; }
+  body.print-checklist .checklist-section > .container{ box-shadow:none !important; margin:0 auto !important; }
+}

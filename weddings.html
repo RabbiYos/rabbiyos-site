@@ -319,7 +319,7 @@
 </section>
 
 <!-- ==================== 6 · צ'ק ליסט ==================== -->
-<section class="section section-alt" aria-labelledby="checklist-title">
+<section class="section section-alt checklist-section" aria-labelledby="checklist-title">
   <div class="container">
     <h2 id="checklist-title" class="section-title mb-2">צ'ק ליסט לחתונה</h2>
     <p class="section-subtitle mb-5"></p>
@@ -492,7 +492,8 @@
     breakpoints: { 0: { slidesPerView: 1 }, 992: { slidesPerView: 2 } }
   });
 
-  function printChecklists() { window.print(); }
+  function printChecklists() { document.body.classList.add('print-checklist'); window.print(); }
+  window.addEventListener('afterprint', function () { document.body.classList.remove('print-checklist'); });
 
   document.getElementById('sendEmailBtn').addEventListener('click', function () {
     const name = document.getElementById('cf-name').value;
