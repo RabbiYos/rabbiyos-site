@@ -1,6 +1,6 @@
 # Rabbi Yosef Baruch Fromer (הרב יוסף ברוך פרומר)
 
-> Israeli Masorti (Conservative) rabbi, officiant, lecturer and author. Leads personal, traditional Jewish wedding ceremonies, prepares families for bar and bat mitzvah, gives lectures and workshops on Judaism and Israeli society, and offers one-on-one spiritual conversations. Formerly the rabbi of the Magen Avraham Masorti congregation in Omer (2021–2026). The site is in Hebrew; one book page is also in English.
+> Israeli Masorti (Conservative) rabbi, officiant, lecturer and author. Leads personal, traditional Jewish wedding ceremonies, prepares families for bar and bat mitzvah, gives lectures and workshops on Judaism and Israeli society, and offers one-on-one spiritual conversations. Formerly the rabbi of the Magen Avraham Masorti congregation in Omer (2021–2026). The site is in Hebrew, with a full English version under /en/.
 
 Contact: phone and WhatsApp +972-54-497-0054 · email terzis@gmail.com · booking https://calendly.com/rabbiyos/talk1hr
 Serves: all of Israel (in person), and Zoom or phone for conversations.
@@ -13,9 +13,11 @@ Serves: all of Israel (in person), and Zoom or phone for conversations.
 - [Personal conversation / שאלת רב – שיחת נפש](https://rabbiyos.com/consultation): one hour of personal and spiritual counsel in person, on Zoom or by phone. Payment according to ability.
 
 ## Books
-- [Light Starts Small / האור מתחיל בקטן](https://rabbiyos.com/posts/light): a family book for the eight nights of Hanukkah, in Hebrew. English edition: [Light Starts Small: A Hanukkah Family Companion](https://rabbiyos.com/en/light). Greek edition (free PDF): [Το φως ξεκινά από τα μικρά](https://payhip.com/b/DVCYB).
-- [No Roses, No Speeches / בחזרה לארץ הארזים](https://rabbiyos.com/posts/b2l): a personal book about war, healing and hope.
-- [Love Is Possible / אפשר גם לאהוב](https://rabbiyos.com/posts/blove): a book of Hebrew poetry, first published in 2011; new expanded edition (2026) with full vowels and color illustrations, printed in Israel by BookPod and sold on Amazon (deluxe color, standard black-and-white, Kindle).
+All books: [ספרים](https://rabbiyos.com/books) · [Books (English)](https://rabbiyos.com/en/books)
+- [2027 Inspiring Jewish Daily Planner / יומן יהודי אישי לשנת 2027](https://rabbiyos.com/en/books/planner2027): a 365-day Jewish daily planner for 2027 (Diaspora holidays and Torah readings), in English with Hebrew and transliteration: a short Jewish quote, a morning intention and planning space each day, a Shabbat intention on Fridays and a weekly parasha insight on Shabbat pages. Color paperback on Amazon. Hebrew page: [יומן יהודי אישי לשנת 2027](https://rabbiyos.com/books/planner2027).
+- [Light Starts Small / האור מתחיל בקטן](https://rabbiyos.com/books/light): a family book for the eight nights of Hanukkah, in Hebrew. English edition: [Light Starts Small: A Hanukkah Family Companion](https://rabbiyos.com/en/books/light). Greek edition (free PDF): [Το φως ξεκινά από τα μικρά](https://payhip.com/b/DVCYB).
+- [No Roses, No Speeches / בחזרה לארץ הארזים](https://rabbiyos.com/books/b2l): a personal book about war, healing and hope.
+- [Love Is Possible / אפשר גם לאהוב](https://rabbiyos.com/books/blove): a book of Hebrew poetry, first published in 2011; new expanded edition (2026) with full vowels and color illustrations, printed in Israel by BookPod and sold on Amazon (deluxe color, standard black-and-white, Kindle).
 
 ## About
 - [About / קצת עליי](https://rabbiyos.com/about): background, education (computer science, philosophy, MBA, Jewish studies; rabbinic ordination at the Schechter Institute) and beliefs.
@@ -38,5 +40,5 @@ The whole site is also available in English under /en/ (translated from Hebrew; 
 - [Home (English)](https://rabbiyos.com/en/)
 - [Weddings](https://rabbiyos.com/en/weddings) · [Wedding preparation](https://rabbiyos.com/en/wedding-prep) · [Bar and bat mitzvah](https://rabbiyos.com/en/barmitzvah) · [Lectures and workshops](https://rabbiyos.com/en/lectures) · [Ask a Rabbi](https://rabbiyos.com/en/consultation)
 - [About](https://rabbiyos.com/en/about) · [Testimonials](https://rabbiyos.com/en/testimonials) · [Media](https://rabbiyos.com/en/publications) · [Contact](https://rabbiyos.com/en/contact)
-- Books: [Light Starts Small](https://rabbiyos.com/en/light) · [No Roses, No Speeches](https://rabbiyos.com/en/posts/b2l) · [Love Is Possible](https://rabbiyos.com/en/posts/blove)
+- Books: [All my books](https://rabbiyos.com/en/books) · [2027 Inspiring Jewish Daily Planner](https://rabbiyos.com/en/books/planner2027) · [Light Starts Small](https://rabbiyos.com/en/books/light) · [No Roses, No Speeches](https://rabbiyos.com/en/books/b2l) · [Love Is Possible](https://rabbiyos.com/en/books/blove)
 - Articles: [Blog](https://rabbiyos.com/en/blog) · [Writing a bar/bat mitzvah d'var Torah](https://rabbiyos.com/en/posts/drasha) · [Family learning](https://rabbiyos.com/en/posts/limud-mishpahti) · [A Greek's guide to Greece](https://rabbiyos.com/en/posts/greek-travel)

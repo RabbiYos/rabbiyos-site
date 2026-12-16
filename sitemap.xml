@@ -109,56 +109,92 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://rabbiyos.com/posts/light</loc>
-    <xhtml:link rel="alternate" hreflang="he" href="https://rabbiyos.com/posts/light" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://rabbiyos.com/en/light" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://rabbiyos.com/posts/light" />
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://rabbiyos.com/books</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://rabbiyos.com/books" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rabbiyos.com/en/books" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rabbiyos.com/books" />
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://rabbiyos.com/en/light</loc>
-    <xhtml:link rel="alternate" hreflang="he" href="https://rabbiyos.com/posts/light" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://rabbiyos.com/en/light" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://rabbiyos.com/posts/light" />
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://rabbiyos.com/en/books</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://rabbiyos.com/books" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rabbiyos.com/en/books" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rabbiyos.com/books" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rabbiyos.com/books/planner2027</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://rabbiyos.com/books/planner2027" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rabbiyos.com/en/books/planner2027" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rabbiyos.com/en/books/planner2027" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rabbiyos.com/en/books/planner2027</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://rabbiyos.com/books/planner2027" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rabbiyos.com/en/books/planner2027" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rabbiyos.com/en/books/planner2027" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rabbiyos.com/books/light</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://rabbiyos.com/books/light" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rabbiyos.com/en/books/light" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rabbiyos.com/books/light" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rabbiyos.com/en/books/light</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://rabbiyos.com/books/light" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rabbiyos.com/en/books/light" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rabbiyos.com/books/light" />
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://rabbiyos.com/posts/b2l</loc>
-    <xhtml:link rel="alternate" hreflang="he" href="https://rabbiyos.com/posts/b2l" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://rabbiyos.com/en/posts/b2l" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://rabbiyos.com/posts/b2l" />
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://rabbiyos.com/books/b2l</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://rabbiyos.com/books/b2l" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rabbiyos.com/en/books/b2l" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rabbiyos.com/books/b2l" />
+    <lastmod>2026-12-16</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://rabbiyos.com/en/posts/b2l</loc>
-    <xhtml:link rel="alternate" hreflang="he" href="https://rabbiyos.com/posts/b2l" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://rabbiyos.com/en/posts/b2l" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://rabbiyos.com/posts/b2l" />
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://rabbiyos.com/en/books/b2l</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://rabbiyos.com/books/b2l" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rabbiyos.com/en/books/b2l" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rabbiyos.com/books/b2l" />
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://rabbiyos.com/posts/blove</loc>
-    <xhtml:link rel="alternate" hreflang="he" href="https://rabbiyos.com/posts/blove" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://rabbiyos.com/en/posts/blove" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://rabbiyos.com/posts/blove" />
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://rabbiyos.com/books/blove</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://rabbiyos.com/books/blove" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rabbiyos.com/en/books/blove" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rabbiyos.com/books/blove" />
+    <lastmod>2026-12-16</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://rabbiyos.com/en/posts/blove</loc>
-    <xhtml:link rel="alternate" hreflang="he" href="https://rabbiyos.com/posts/blove" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://rabbiyos.com/en/posts/blove" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://rabbiyos.com/posts/blove" />
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://rabbiyos.com/en/books/blove</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://rabbiyos.com/books/blove" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rabbiyos.com/en/books/blove" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rabbiyos.com/books/blove" />
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -289,24 +325,6 @@
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://rabbiyos.com/contact</loc>
-    <xhtml:link rel="alternate" hreflang="he" href="https://rabbiyos.com/contact" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://rabbiyos.com/en/contact" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://rabbiyos.com/contact" />
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://rabbiyos.com/en/contact</loc>
-    <xhtml:link rel="alternate" hreflang="he" href="https://rabbiyos.com/contact" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://rabbiyos.com/en/contact" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://rabbiyos.com/contact" />
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://rabbiyos.com/accessibility</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://rabbiyos.com/accessibility" />
     <xhtml:link rel="alternate" hreflang="en" href="https://rabbiyos.com/en/accessibility" />
@@ -320,24 +338,6 @@
     <xhtml:link rel="alternate" hreflang="he" href="https://rabbiyos.com/accessibility" />
     <xhtml:link rel="alternate" hreflang="en" href="https://rabbiyos.com/en/accessibility" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://rabbiyos.com/accessibility" />
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://rabbiyos.com/privacy</loc>
-    <xhtml:link rel="alternate" hreflang="he" href="https://rabbiyos.com/privacy" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://rabbiyos.com/en/privacy" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://rabbiyos.com/privacy" />
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  <url>
-    <loc>https://rabbiyos.com/en/privacy</loc>
-    <xhtml:link rel="alternate" hreflang="he" href="https://rabbiyos.com/privacy" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://rabbiyos.com/en/privacy" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://rabbiyos.com/privacy" />
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
